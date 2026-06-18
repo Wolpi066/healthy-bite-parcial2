@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- verde para darle onda nutricional a la app -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_dark">#1B5E20</color>
+
+    <!-- el total se pone rojo cuando pasa las 500 kcal -->
+    <color name="alert_red">#D32F2F</color>
+    <!-- naranja para avisar que estamos cerca del limite del dia -->
+    <color name="warning_orange">#F57C00</color>
+    <color name="text_gray">#666666</color>
+    <color name="divider_gray">#E0E0E0</color>
+</resources>

@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">HealthyBite</string>
+
+    <!-- Pantalla 1: registro -->
+    <string name="greeting_default">Hola!</string>
+    <string name="greeting_format">Hola, %1$s!</string>
+    <string name="register_title">Registrar alimento</string>
+    <string name="hint_food_name">Nombre del alimento</string>
+    <string name="hint_calories">Calorias base</string>
+    <string name="check_processed">Es un alimento procesado (suma 10%)</string>
+    <string name="button_calculate">Calcular</string>
+    <string name="button_view_diary">Ver mi diario</string>
+    <string name="error_name">Ingresa un nombre</string>
+    <string name="error_calories">Las calorias tienen que ser mayores a 0</string>
+
+    <!-- Dialogo del nombre (primera vez) -->
+    <string name="dialog_name_title">Como te llamas?</string>
+    <string name="dialog_name_hint">Tu nombre</string>
+    <string name="dialog_name_save">Guardar</string>
+
+    <!-- Pantalla 2: calculo y confirmacion -->
+    <string name="calc_title">Resumen del alimento</string>
+    <string name="label_name">Alimento</string>
+    <string name="label_category">Categoria</string>
+    <string name="label_total">Total de calorias</string>
+    <string name="button_confirm">Confirmar</string>
+    <string name="button_back">Volver</string>
+    <string name="saved_ok">Alimento guardado!</string>
+
+    <!-- Pantalla 3: diario -->
+    <string name="diary_title">Mi Diario</string>
+    <string name="diary_empty">Todavia no cargaste ningun alimento</string>
+    <string name="button_reset">Reiniciar dia</string>
+    <string name="add_food">Agregar alimento</string>
+
+    <!-- Medidor de calorias del dia -->
+    <string name="daily_calories_label">Calorias de hoy</string>
+    <string name="calories_of_goal">%1$d / %2$d kcal</string>
+    <string name="status_ok">Vas bien, te quedan %1$d kcal</string>
+    <string name="status_warning">Cuidado, estas cerca del limite del dia</string>
+    <string name="status_over">Te pasaste por %1$d kcal del objetivo de hoy!</string>
+
+    <!-- Formatos reutilizables -->
+    <string name="kcal_format">%1$d kcal</string>
+    <string name="processed_badge">Procesado</string>
+    <string name="nav_back">Volver</string>
+</resources>
