@@ -8,7 +8,7 @@ Segundo examen de Desarrollo de Aplicaciones Android con Kotlin.
 
 ## Video de demostracion
 
-> Link al video mostrando el funcionamiento de la app: **(agregar aca el link)**
+> Link al video mostrando el funcionamiento de la app: **https://drive.google.com/file/d/1uoFASri1IbXPZgwJqfofqhbebqGQovl8/view?usp=sharing**
 
 ## Pantallas
 
@@ -51,7 +51,7 @@ Repository por separado.
 - [x] **SharedPreferences:** saludo con el nombre guardado + total acumulado persistido
 - [x] **Validacion estricta:** si las calorias son 0 o negativas no avanza y marca error
 
-### Extras (suman puntos)
+### Extras
 
 - [x] **Repository** para manejar las SharedPreferences
 - [x] **Parcelable** para pasar el objeto FoodItem entre pantallas
@@ -77,5 +77,5 @@ saluda directamente.
 
 ## Tecnologias
 
-Kotlin, Android SDK (Views, sin Jetpack Compose), AndroidX Lifecycle (ViewModel +
+Kotlin, Android SDK, AndroidX Lifecycle (ViewModel +
 LiveData), RecyclerView, Material Components, View Binding.
